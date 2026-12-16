@@ -13,6 +13,8 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    # The Hub only accepts deploys that carry this GitHub Actions environment
+    environment: production
     steps:
       - uses: actions/checkout@v4
 
